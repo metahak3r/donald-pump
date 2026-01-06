@@ -1,0 +1,13 @@
+[programs.localnet]
+donald_pump = "11111111111111111111111111111111"
+
+[registry]
+url = "https://anchor.project.io"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[program]
+name = "donald_pump"
+version = "0.1.0"
